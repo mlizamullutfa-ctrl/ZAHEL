@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Zanell</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_tasks">Tugas</string>
+    <string name="nav_vault">Brankas</string>
+    <string name="nav_settings">Pengaturan</string>
+    <string name="privacy_mode_on">Mode Privasi Aktif</string>
+    <string name="privacy_mode_off">Mode Privasi</string>
+    <string name="action_new_task">+ Tugas Baru</string>
+    <string name="action_open_vault">Buka Brankas</string>
+    <string name="action_lock_now">Kunci Sekarang</string>
+    <string name="action_summarize_notes">Rangkum Catatan</string>
+    <string name="action_break_down_task">Pecah Tugas Besar</string>
+    <string name="action_extract_text">Ekstrak Teks Gambar</string>
+    <string name="cd_hero_banner">Ilustrasi ruang kerja pribadi Zanell</string>
+    <string name="cd_vault_shield">Ilustrasi perisai keamanan Brankas Pribadi</string>
+</resources>

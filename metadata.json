@@ -1,0 +1,6 @@
+{
+  "name": "Zanell",
+  "description": "Ruang kerja pribadi untuk mengelola tugas kuliah, brankas foto & catatan rahasia ber-PIN, backup JSON, dan asisten AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
